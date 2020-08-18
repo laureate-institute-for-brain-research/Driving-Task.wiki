@@ -10,6 +10,7 @@
 	ASIO4ALL_2_11_English.exe
 	Test latency by running sound_test.py.
 		An 'X' will appear and disappear a few times--there should also be a burst of white noise that occurs simultaneously if things are working properly.  If things are not, there may be a delay of ~400ms.
+3) Connect [joystick](joystick)
 
 
 		
