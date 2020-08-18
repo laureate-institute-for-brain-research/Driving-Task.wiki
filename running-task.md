@@ -15,3 +15,5 @@
 
 ## Saved Files
 Output Data will get saved to `C:/StimTool/data/`
+If folder doesn't exist, StimTool will create it.
+To modify this location, it can be set in the `C:\StimTool-Driving\JustDriving.params` file.
