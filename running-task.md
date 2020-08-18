@@ -13,6 +13,8 @@
 **Note: You could also select free but that will give you additional options to select the task, as well as the run order.
 (This only applies to when there are additional tasks, runs. However, this repo only contains 1 task and 1 run)
 
+**Exit Note: Pressing the **esc** key will escape you out of the task.
+
 ## Saved Files
 Output Data will get saved to `C:/StimTool/data/`
 If folder doesn't exist, StimTool will create it.
