@@ -1,6 +1,6 @@
 ## Copy Repo to path
 1) Download repo zip
-2) Move the **Driving-Task** folder to `C:\`
+2) Move the **Driving-Task-master** folder to `C:\`
 
 # *INSTALL INSTRUCTIONS*
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
@@ -12,11 +12,10 @@
 		An 'X' will appear and disappear a few times--there should also be a burst of white noise that occurs simultaneously if things are working properly.  If things are not, there may be a delay of ~400ms.
 
 
-3) After installing psychopy, put StimTool-Driving under C:\
 		
 ## To run the driving task, 
 either run StimTool-shortcut or open PsychoPy coder view, then open the StimTool.py script and run it.
 
 You can also go to the [Running Task](running-task) Page to get more info.
 
-**To change the number of trials, edit StimTool-Driving\Driving\DR_R1.schedule**
+**To change the number of trials, edit `Driving\DR_R1.schedule`**
