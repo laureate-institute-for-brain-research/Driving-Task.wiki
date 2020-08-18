@@ -1,3 +1,7 @@
+## Copy Repo to path
+1) Download repo zip
+2) Move the **Driving-Task** folder to `C:\`
+
 # *INSTALL INSTRUCTIONS*
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
 
