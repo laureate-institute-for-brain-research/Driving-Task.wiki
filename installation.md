@@ -2,11 +2,11 @@
 * Windows OS
 * [Joystick](joystick)
 
-## Copy Repo to path
+## 1) Copy Repo to path
 1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Driving-Task/archive/master.zip)
 2) Move the **Driving-Task-master** folder to `C:\`
 
-## Install Instructions
+## 2) Installation
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
 
 2) Install ASIO4ALL
@@ -18,7 +18,7 @@
 
 
 		
-## To run the driving task, 
+## 3) Running the driving task, 
 either run StimTool-shortcut or open PsychoPy coder view, then open the StimTool.py script and run it.
 
 You can also go to the [Running Task](running-task) Page to get more info.
