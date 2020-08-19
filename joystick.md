@@ -5,4 +5,4 @@ This particular task was tested on [Logitech Extreme 3D Pro](https://www.logitec
 
 ## Issues
 Note: joystick under pyglet doesn't officially work in psychopy3.
-Using 'pygame' is another alternative. However using pygame seems time to break audio. If that is a suitable sacrifice, that this can be changed in StimToolLib.py in the function `general_setup()` under *winType*.
+Using 'pygame' is another alternative. However using pygame seems time to break audio. If that is a suitable sacrifice, this can be changed in StimToolLib.py in the function `general_setup()` under *winType*.
