@@ -1,3 +1,9 @@
+# Installion 
+
+## Hardware Requirements
+* Windows OS
+* [Joystick](joystick)
+
 ## Copy Repo to path
 1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Driving-Task/archive/master.zip)
 2) Move the **Driving-Task-master** folder to `C:\`
