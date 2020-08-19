@@ -18,7 +18,7 @@
 
 
 		
-## 3) Running the driving task, 
+## 3) Running the driving task
 either run StimTool-shortcut or open PsychoPy coder view, then open the StimTool.py script and run it.
 
 You can also go to the [Running Task](running-task) Page to get more info.
