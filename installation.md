@@ -1,5 +1,3 @@
-# Installion 
-
 ## Hardware Requirements
 * Windows OS
 * [Joystick](joystick)
@@ -8,7 +6,7 @@
 1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Driving-Task/archive/master.zip)
 2) Move the **Driving-Task-master** folder to `C:\`
 
-# *INSTALL INSTRUCTIONS*
+## Install Instructions
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
 
 2) Install ASIO4ALL
